@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Pure Lean 4 Formal Resolution of HLTH-20104: DUP Reduction, CHR Low-Prevalence PPV Ceiling, Universal Prevention, and Early-Psychosis Resource Optimality"
+message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
+type: software
+authors:
+  - alias: sntntHb
+    name: sntntHb
+repository-code: "https://github.com/sntntHb/hlth-20104-preventing-schizophrenia-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-21"
+keywords:
+  - lean4
+  - formal-verification
+  - schizophrenia-prevention
+  - early-psychosis
+  - mental-health
+  - hlth-20104

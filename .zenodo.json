@@ -1,0 +1,26 @@
+{
+  "title": "Lean 4 Mathematical Model Formalization for HLTH-20104: HLTH-20104: Formal Epidemiological & Screening Theory for Preventing Schizophrenia (Lean 4)",
+  "description": "<p>This repository provides a machine-checked Lean 4 mathematical model formalization motivated by <strong>HLTH-20104</strong> (Jordan E. DeVylder, <em>Preventing Schizophrenia and Severe Mental Illness: A Grand Challenge for Social Work</em>, <em>Research on Social Work Practice</em> *<em>26</em>*(4), 449–459, 2015/2016, DOI: 10.1177/1049731515622687). It formalizes idealized mathematical structures related to <strong>HLTH-20104: Formal Epidemiological &amp; Screening Theory for Preventing Schizophrenia (Lean 4)</strong>; it is a theoretical formalization and does not claim to resolve empirical, clinical, or policy open questions of the source literature.</p><p>Over an arbitrary ordered field <code>K</code>, 5 main theorems are proved: (1) <code>dup_linear_functional_loss_reduction</code> (dup linear functional loss reduction) establishes <code>(L0 + α · d1) − (L0 + α · d2) = α · (d1 − d2) ∧ L0 + α · d2 &lt; L0 + α · d1</code>; (2) <code>chr_low_prevalence_ppv_ceiling</code> (chr low prevalence ppv ceiling) establishes <code>chrPPV π se fpr &lt; 1 / (1 + 1) ↔ π · se &lt; (1 − π) · fpr</code>; (3) <code>chr_ppv_rational_witness</code> (chr ppv rational witness) establishes <code>chrPPV (mkQ 1 100) (mkQ 4 5) (mkQ 1 10) &lt; mkQ 1 2</code>; (4) <code>universal_vs_indicated_risk_shift</code> (universal vs indicated risk shift) establishes <code>δI · (fH · rH) &lt; δU · (fH · rH + fL · rL) ↔ (δI − δU) · (fH · rH) &lt; δU · (fL · rL)</code>; (5) <code>early_psychosis_prevention_sos_optimum</code> (early psychosis prevention sos optimum) establishes <code>psychosisBurden a b xU xC − ((a + b) · (a + b)) / B = ((a · xC − b · xU) · (a · xC − b · xU)) / (B · xU · xC) ∧ ((a + b) · (a + b)) / B ≤ psychosisBurden a b xU xC</code>.</p><p>All proofs are machine-checked in <code>PreventingSchizophreniaResolution.lean</code> (1,207 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20104-preventing-schizophrenia-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "public health",
+    "hlth",
+    "preventing",
+    "schizophrenia"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1177/1049731515622687",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ]
+}
